@@ -1,0 +1,4 @@
+Model,Accuracy
+Naive Bayes,0.684375
+Logistic Regression,0.6935416666666666
+SVM,0.69375
